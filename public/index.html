@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instituto Federal Fluminense — Portal</title>
+  <meta name="description" content="Portal institucional do Instituto Federal Fluminense (IFF) — campi, polos, cursos e serviços para estudantes e servidores.">
+  <style>
+    :root{
+      --accent:#005b96;
+      --muted:#6b7280;
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#102a43;line-height:1.45}
+    .container{max-width:1100px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:78px;height:78px;border-radius:8px;background:linear-gradient(180deg,#e6f0fb,#fff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{color:var(--muted);margin-top:8px}
+
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:24px;margin-top:18px;align-items:start}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,42,67,0.06)}
+
+    .stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .stat{flex:1 1 140px;padding:12px;border-radius:10px;background:#f8fbff;text-align:center}
+    .stat strong{display:block;font-size:1.25rem;color:var(--accent)}
+    .actions{display:flex;flex-direction:column;gap:12px;align-items:center}
+
+    .actions a img{width:180px;height:auto;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);transition:transform .2s, box-shadow .2s}
+    .actions a img:hover{transform:scale(1.05);box-shadow:0 8px 20px rgba(0,0,0,0.15)}
+
+    footer{margin-top:26px;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .actions{flex-direction:row;flex-wrap:wrap;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo" aria-hidden="true">IFF</div>
+      <div>
+        <h1>Instituto Federal Fluminense</h1>
+        <p class="lead">Presente em 12 municípios do Estado do Rio de Janeiro — oferta de formação técnica, tecnológica e superior com foco em inovação e inclusão.</p>
+      </div>
+    </header>
+
+    <main class="hero">
+      <section class="card" aria-labelledby="sobre">
+        <h2 id="sobre">Sobre o IFF</h2>
+        <p>O Instituto Federal Fluminense (IFF) possui ampla atuação territorial, com 12 campi, além de unidades e polos de referência em ensino, pesquisa e extensão. Reúne mais de <strong>15.000 estudantes</strong> e aproximadamente <strong>1.500 servidores</strong> entre docentes e técnico-administrativos (dados extraídos do Painel Transparência IFF — fevereiro de 2023).</p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem">
+            <small>Campi</small>
+            <strong>12</strong>
+          </div>
+          <div class="stat" role="listitem">
+            <small>Estudantes</small>
+            <strong>15.000+</strong>
+          </div>
+          <div class="stat" role="listitem">
+            <small>Servidores</small>
+            <strong>1.500</strong>
+          </div>
+        </div>
+
+        <p style="margin-top:12px;color:var(--muted);font-size:0.95rem">Unidades notáveis: Polo de Inovação Campos dos Goytacazes, Centro de Referência em TIC na Educação, Unidade de Formação de Cordeiro e Reitoria.</p>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Quem é você?</h3>
+          <div class="actions">
+            <a href="http://localhost:8000/src/aluno.php" aria-label="Sou estudante">
+              <img src="aluno.png" alt="Acesso para estudantes">
+            </a>
+            <a href="http://localhost:8000/src/Professor.php" aria-label="Sou professor">
+              <img src="professor.jpeg" alt="Acesso para professores">
+            </a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Dados institucionais | Para informações atualizadas consulte o Painel Transparência do IFF.</p>
+    </footer>
+  </div>
+</body>
+</html>
